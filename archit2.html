@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image: url("menu.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 800px;
+            margin: 0;
+        }
+
+        #bar{
+            height: 100px;
+            width: 100%;
+            color: rgb(23, 14, 14);
+            background-color: rgb(196, 142, 95);
+            text-align: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 10;
+        }
+
+        .container{
+            margin-top: 150px;   /* pushes below navbar */
+            display: flex;
+            flex-direction: column; /* stack two rows */
+            gap: 40px;
+            align-items: center;
+        }
+
+        .row{
+            display: flex;       /* make items side by side */
+            gap: 40px;           /* space between Tea & Coffee */
+            justify-content: center;
+        }
+
+        .card{
+            width: 300px;
+            min-height: 350px;
+            border: 5px solid rgb(183, 161, 161); 
+            background-color: rgb(113, 91, 62);
+            font-size: 22px;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="bar"><h1>SMART CAFE MENU CARD :</h1></div>
+
+    <div class="container">
+        <!-- Row 1: Tea & Coffee -->
+        <div class="row">
+            <div class="card">
+                <h1>TEA</h1>
+                <ul>
+                    <li>Tea 10rs/-</li>
+                    <li>Masala tea 20rs/-</li>
+                    <li>Green tea 25rs/-</li>
+                    <li>Black tea 15rs/-</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h1>COFFEE</h1>
+                <ul>
+                    <li>Cold Coffee 40rs/-</li>
+                    <li>Hot Coffee 20rs/-</li>
+                    <li>Black Coffee 25rs/-</li>
+                    <li>Cappuccino 50rs/-</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Row 2: Snacks & Food Items -->
+        <div class="row">
+            <div class="card">
+                <h1>SNACKS</h1>
+                <ul>
+                    <li>Biscuits 15rs/-</li>
+                    <li>Chocolates 10rs/-</li>
+                    <li>Cake 25rs/-</li>
+                    <li>Pastries 30rs/-</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h1>FOOD ITEMS</h1>
+                <ul>
+                    <li>Maggi 25rs/-</li>
+                    <li>Pasta 20rs/-</li>
+                    <li>Puff 25rs/-</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <h1>THANK YOU FOR VISIT US!!</h1>
+    <h2>visit us at<a href="aryanv@gmail.com"></a>  </h2>
+</body>
+</html>
